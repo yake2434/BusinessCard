@@ -1,5 +1,5 @@
 # 網站配置
-# 主題名稱，對應至目錄：./theme/xxxx
+# 主題名稱，對應至目錄：./themes/xxxx
 theme: default
 
 # HTML 語言設定
@@ -8,57 +8,71 @@ lang: "zh-TW"
 # 插件（目前無特殊數字抓取需求，留空即可）
 plugins:
 
-# Google Analytics 追蹤 ID (若未來有申請可填入)
+# Google Analytics 追蹤 ID（若未來有申請可填入）
 google_analytics_id:
 
-# HTML 標題
-title: "橙色的品源"
+# 正式網站網址（SEO canonical、Open Graph 與結構化資料使用）
+site_url: "https://yake2434.github.io/BusinessCard/"
+canonical_url: "https://yake2434.github.io/BusinessCard/"
 
-# 頭像圖片路徑 (請記得將您的專屬 Logo 圖片存成 profile.jpeg 放入 images 資料夾替換)
+# HTML 標題（搜尋結果與瀏覽器分頁顯示）
+title: "橙色的品源｜台灣宗教民俗與在地文化影像記錄"
+
+# 搜尋引擎與 AI 摘要使用的精簡描述
+description: "「橙色的品源」由陳品源經營，透過影片與攝影記錄台灣廟會、土地信仰、宗教民俗、庄頭故事與在地生活，也分享旅遊、環島健行與美食。歡迎追蹤官方 YouTube、Instagram、Facebook 與 Threads。"
+
+# 頭像圖片路徑
 avatar: "./images/profile.jpg"
+avatar_alt: "橙色的品源創作者陳品源的個人照片"
+og_image: "https://yake2434.github.io/BusinessCard/images/profile.jpg"
+og_image_alt: "橙色的品源創作者陳品源的個人照片"
 
 # 名稱區塊文字
 name: "橙色的品源"
 
-# 標語區塊文字 (使用 |- 來保留您設計的換行排版)
+# 首頁可見標語
 tagline: |-
   用影像記錄土地信仰，捕捉台灣文化與人文脈動。
   <br>🎥 台灣宗教民俗文化記錄頻道
-  <br>偶爾也會分享旅遊景點、環島健行、在地美食與生活日常。
-  <br>👉 歡迎訂閱下面各平台，帶你一起認識台灣!
-  <br>Capturing the heart of Taiwan’s traditions through my lens.
-  <br>Hey, I’m Pinyuan! Join me as I explore the hidden gems of Taiwan.
-  <br>🎥 Documenting Taiwan’s Religious & Folk Culture
-  <br>You’ll also find me sharing my travel adventures, hiking trips, local eats, and everyday life.
-  <br>👉 Subscribe and follow my journey to discover the real Taiwan!
-# 連結列表
+  <br>也分享旅遊景點、環島健行、在地美食與生活日常。
+  <br>Documenting Taiwan’s religious and folk culture through film and photography.
+
+# 官方平台連結
 links:
   - link:
       icon: "fa-brands fa-youtube"
-      text: "Youtube>影片"
+      text: "YouTube｜廟會與民俗影片"
       url: "https://www.youtube.com/@yake2434"
-      alt: "橙色的品源 Youtube 頻道"
-      title: "橙色的品源 Youtube 頻道"
+      alt: "橙色的品源官方 YouTube 頻道"
+      title: "前往橙色的品源官方 YouTube 頻道"
       target: "_blank"
   - link:
       icon: "fa-brands fa-instagram"
-      text: "Instagram>相片"
+      text: "Instagram｜攝影與日常"
       url: "https://www.instagram.com/yake2434"
-      alt: "橙色的品源 Instagram"
-      title: "橙色的品源 Instagram"
+      alt: "橙色的品源官方 Instagram"
+      title: "前往橙色的品源官方 Instagram"
       target: "_blank"
   - link:
       icon: "fa-brands fa-facebook"
-      text: "Facebook>相簿"
-      url: "https://facebook.com/yake2434"
-      alt: "橙色的品源 Facebook"
-      title: "橙色的品源 Facebook"
+      text: "Facebook｜相簿與近況"
+      url: "https://www.facebook.com/yake2434"
+      alt: "橙色的品源官方 Facebook"
+      title: "前往橙色的品源官方 Facebook"
+      target: "_blank"
+  - link:
+      icon: "fa-brands fa-threads"
+      text: "Threads｜庄腳生活記事"
+      url: "https://www.threads.net/@yake2434"
+      alt: "橙色的品源官方 Threads"
+      title: "前往橙色的品源官方 Threads"
       target: "_blank"
 
 # 頁尾文字
-footer: >
-  歡迎邀請拍攝！相關合作請私訊 Instagram 或 Facebook 或mail到 yake2434@gmail.com 與我聯繫。
+footer: >-
+  歡迎邀請拍攝與合作！可私訊 Instagram、Facebook，或寄信至
+  <a href="mailto:yake2434@gmail.com">yake2434@gmail.com</a> 與我聯繫。
 
 # 頁尾版權聲明
-copyright: >
-  © 2026 橙色的品源。由 <a href="https://github.com/ZhgChgLi/linkyee" target="_blank">linkyee</a> 提供技術支持。
+copyright: >-
+  © 2026 橙色的品源。由 <a href="https://github.com/ZhgChgLi/linkyee" target="_blank" rel="noopener noreferrer">linkyee</a> 提供技術支持。

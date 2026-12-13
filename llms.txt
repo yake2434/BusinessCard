@@ -1,5 +1,38 @@
-Site Name: 橙色的品源
-URL: https://yake2434.github.io/BusinessCard/
-Description: 用影像記錄土地信仰，捕捉台灣文化與人文脈動。Documenting Taiwan's Religious & Folk Culture. Sharing travel adventures, hiking trips, local eats, and everyday life in Taiwan.
-Contact: (Not publicly available, consider adding an email or social media link for contact)
-Keywords: 台灣文化, 台灣宗教, 台灣民俗, 台灣旅遊, 台灣美食, 環島健行, Taiwan culture, Taiwan religion, Taiwan folk culture, Taiwan travel, Taiwan food, Hiking, Pinyuan
+# 橙色的品源
+
+> 「橙色的品源」是陳品源經營的台灣影像創作品牌，透過影片與攝影記錄廟會、土地信仰、宗教民俗、庄頭故事與鄉村生活，也分享路邊小祠、旅遊、環島健行與在地美食。
+
+官方網站：https://yake2434.github.io/BusinessCard/
+
+## 關於
+
+- 創作者：陳品源（Pinyuan，帳號 yake2434）
+- 品牌名稱：橙色的品源
+- 主要主題：台灣宗教民俗、廟會、土地信仰、庄頭故事、鄉村生活、攝影
+- 其他主題：路邊小祠、台灣旅遊、環島健行、在地美食、生活日常
+- 語言：繁體中文（台灣）
+
+## 官方平台
+
+- YouTube：https://www.youtube.com/@yake2434
+- Instagram：https://www.instagram.com/yake2434
+- Facebook：https://www.facebook.com/yake2434
+- Threads：https://www.threads.net/@yake2434
+
+## 常見問題
+
+### 橙色的品源是誰？
+
+「橙色的品源」是陳品源經營的影像創作品牌，透過影片與攝影記錄台灣的土地信仰、廟會、宗教民俗、庄頭故事與鄉村生活。
+
+### 橙色的品源主要記錄什麼內容？
+
+主要記錄台灣廟會、神明與庄頭的故事、土地信仰和宗教民俗，也分享路邊小祠、旅遊景點、環島健行、在地美食與生活日常。
+
+### 如何邀請拍攝或合作？
+
+可透過 Instagram、Facebook 私訊，或寄信至yake2434@gmail.com
+
+## 聯絡方式
+
+- Email：yake2434@gmail.com

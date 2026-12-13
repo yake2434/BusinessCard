@@ -2,147 +2,209 @@
 <html lang="{{ lang }}">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>{{ title }}</title>
+  <meta name="description" content="{{ description }}" />
+  <meta name="author" content="陳品源（橙色的品源）" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <link rel="canonical" href="{{ canonical_url }}" />
+  <link rel="alternate" hreflang="zh-TW" href="{{ canonical_url }}" />
+  <link rel="alternate" hreflang="x-default" href="{{ canonical_url }}" />
+  <meta name="last-modified" content="{{ last_modified_at }}" />
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f7f7f7" />
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1b1b1e" />
 
-  <meta charset="UTF-8">
-  <meta name="last-modified" content="{{ last_modified_at }}">
-  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f7f7f7">
-  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1b1b1e">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta
-    name="viewport"
-    content="width=device-width, user-scalable=no initial-scale=1, shrink-to-fit=no, viewport-fit=cover"
-  >
-
+  <meta property="og:type" content="profile" />
+  <meta property="og:locale" content="zh_TW" />
+  <meta property="og:site_name" content="橙色的品源" />
   <meta property="og:title" content="{{ title }}" />
-  <meta name="author" content="{{ name }}" />
-  <meta property="og:locale" content="en" />
-  <meta name="description" content="{{ tagline }}" />
-  <meta property="og:description" content="{{ tagline }}" />
-  <meta property="og:site_name" content="{{ title }}" />
-  <meta property="og:image" content="{{ avatar }}" />
-  <meta property="og:type" content="article" />
+  <meta property="og:description" content="{{ description }}" />
+  <meta property="og:url" content="{{ canonical_url }}" />
+  <meta property="og:image" content="{{ og_image }}" />
+  <meta property="og:image:alt" content="{{ og_image_alt }}" />
+  <meta property="profile:first_name" content="品源" />
+  <meta property="profile:last_name" content="陳" />
+  <meta property="profile:username" content="yake2434" />
+
   <meta name="twitter:card" content="summary_large_image" />
-  <meta property="twitter:image" content="{{ avatar }}" />
-  <meta property="twitter:title" content="{{ title }}" />
+  <meta name="twitter:title" content="{{ title }}" />
+  <meta name="twitter:description" content="{{ description }}" />
+  <meta name="twitter:image" content="{{ og_image }}" />
+  <meta name="twitter:image:alt" content="{{ og_image_alt }}" />
 
-  <link rel="apple-touch-icon" sizes="180x180" href="./images/favicons/apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicons/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="./images/favicons/favicon-16x16.png">
-  <link rel="manifest" href="./images/favicons/site.webmanifest">
-  <link rel="shortcut icon" href="./images/favicons/favicon.ico">
-  <meta name="apple-mobile-web-app-title" content="{{ title }}">
-  <meta name="application-name" content="{{ title }}">
-  <meta name="msapplication-TileColor" content="#da532c">
-  <meta name="msapplication-config" content="./images/favicons/browserconfig.xml">
-  <meta name="theme-color" content="#ffffff">
-
+  <link rel="apple-touch-icon" sizes="180x180" href="./images/favicons/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicons/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="./images/favicons/favicon-16x16.png" />
+  <link rel="manifest" href="./images/favicons/site.webmanifest" />
+  <link rel="shortcut icon" href="./images/favicons/favicon.ico" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="橙色的品源" />
+  <meta name="application-name" content="橙色的品源" />
+  <meta name="msapplication-TileColor" content="#da532c" />
+  <meta name="msapplication-config" content="./images/favicons/browserconfig.xml" />
 
   <link rel="stylesheet" href="./styles.css" />
   <script type="application/ld+json">
-{
-"@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "橙色的品源",
-  "url": "https://yake2434.github.io/BusinessCard/",
-  "description": "用影像記錄土地信仰，捕捉台灣文化與人文脈動。🎥 台灣宗教民俗文化記錄頻道。偶爾也會分享旅遊景點、環島健行、在地美食與生活日常。Capturing the heart of Taiwan’s traditions through my lens. Hey, I’m Pinyuan! Join me as I explore the hidden gems of Taiwan. 🎥 Documenting Taiwan’s Religious & Folk Culture. You’ll also find me sharing my travel adventures, hiking trips, local eats, and everyday life. Subscribe and follow my journey to discover the real Taiwan!",
-  "logo": "https://yake2434.github.io/BusinessCard/images/icon.png",
-  "sameAs": [
-    "https://www.youtube.com/@Pinyuan",
-    "https://www.instagram.com/yake2434/",
-    "https://www.facebook.com/yake2434/"
-  ],
-  "address": {
-    "@type": "PostalAddress",
-    "addressCountry": "TW"
-  },
-  "founder": {
-    "@type": "Person",
-    "name": "Pinyuan"
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfilePage",
+        "@id": "https://yake2434.github.io/BusinessCard/#profilepage",
+        "url": "https://yake2434.github.io/BusinessCard/",
+        "name": "橙色的品源｜台灣宗教民俗與在地文化影像記錄",
+        "description": "「橙色的品源」由陳品源經營，透過影片與攝影記錄台灣廟會、土地信仰、宗教民俗、庄頭故事與在地生活，也分享旅遊、環島健行與美食。歡迎追蹤官方 YouTube、Instagram、Facebook 與 Threads。",
+        "inLanguage": "zh-TW",
+        "isPartOf": {
+          "@id": "https://yake2434.github.io/BusinessCard/#website"
+        },
+        "mainEntity": {
+          "@id": "https://yake2434.github.io/BusinessCard/#person"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://yake2434.github.io/BusinessCard/#website",
+        "url": "https://yake2434.github.io/BusinessCard/",
+        "name": "橙色的品源",
+        "alternateName": ["橙色的品源 X 記錄在地生活", "Pinyuan", "yake2434"],
+        "description": "台灣宗教民俗、廟會、土地信仰與在地生活的影像記錄。",
+        "inLanguage": "zh-TW",
+        "publisher": {
+          "@id": "https://yake2434.github.io/BusinessCard/#person"
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://yake2434.github.io/BusinessCard/#person",
+        "name": "陳品源",
+        "alternateName": ["橙色的品源", "Pinyuan", "yake2434"],
+        "url": "https://yake2434.github.io/BusinessCard/",
+        "image": "https://yake2434.github.io/BusinessCard/images/profile.jpg",
+        "email": "mailto:yake2434@gmail.com",
+        "jobTitle": "影像創作者",
+        "description": "陳品源以「橙色的品源」經營 YouTube、Instagram、Facebook 與 Threads，透過影片與攝影記錄台灣廟會、土地信仰、宗教民俗、庄頭故事與鄉村生活。",
+        "knowsAbout": [
+          "台灣宗教民俗",
+          "台灣廟會",
+          "土地信仰",
+          "庄頭故事",
+          "鄉村生活",
+          "攝影",
+          "台灣旅遊",
+          "環島健行",
+          "在地美食"
+        ],
+        "sameAs": [
+          "https://www.youtube.com/@yake2434",
+          "https://www.instagram.com/yake2434",
+          "https://www.facebook.com/yake2434",
+          "https://www.threads.net/@yake2434"
+        ],
+        "mainEntityOfPage": {
+          "@id": "https://yake2434.github.io/BusinessCard/#profilepage"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://yake2434.github.io/BusinessCard/#faq",
+        "url": "https://yake2434.github.io/BusinessCard/#faq",
+        "inLanguage": "zh-TW",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "橙色的品源是誰？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "「橙色的品源」是陳品源經營的影像創作品牌，透過影片與攝影記錄台灣的土地信仰、廟會、宗教民俗、庄頭故事與鄉村生活。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "橙色的品源主要記錄什麼內容？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "主要記錄台灣廟會、神明與庄頭的故事、土地信仰和宗教民俗，也分享路邊小祠、旅遊景點、環島健行、在地美食與生活日常。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "可以在哪裡追蹤橙色的品源？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "可以在 YouTube、Instagram、Facebook 與 Threads 搜尋「橙色的品源」或帳號 yake2434；本頁提供的連結皆為官方平台。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "如何邀請橙色的品源拍攝或合作？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "可透過 Instagram、Facebook 私訊，或寄信至yake2434@gmail.com"
+            }
+          }
+        ]
+      }
+    ]
   }
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "橙色的品源主要記錄什麼內容？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "主要記錄台灣的土地信仰、宗教民俗文化，並透過影像捕捉台灣文化與人文脈動。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "除了文化記錄，還會分享其他內容嗎？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "偶爾也會分享旅遊景點、環島健行、在地美食與生活日常。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "如何在社群媒體上追蹤橙色的品源？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "請參考網站上的連結，追蹤 YouTube, Instagram, Facebook。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "橙色的品源的創作者是誰？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "橙色的品源的創作者是 Pinyuan。"
-      }
-    }
-  ]    
-}
-</script>
+  </script>
 </head>
 <body>
-  <div class="container">
-    <div class="profile">
-      <img src="{{ avatar }}" alt="Profile Picture" class="profile-pic" />
-      <h1 class="name">{{ name }}</h1>
+  <main class="container">
+    <section class="profile" aria-labelledby="site-name">
+      <img src="{{ avatar }}" alt="{{ avatar_alt }}" class="profile-pic" width="120" height="120" />
+      <h1 id="site-name" class="name">{{ name }}</h1>
       <p class="description">{{ tagline }}</p>
-    </div>
+    </section>
 
-    <div class="links">
+    <nav class="links" aria-label="橙色的品源官方平台">
       {% for item in links %}
         {% assign link = item.link %}
-        <a href="{{ link.url }}" target="{{ link.target }}" class="link-button" alt="{{ link.alt }}" title="{{ link.title }}">
-          <i class="{{ link.icon }}"></i> {{ link.text }}
+        <a href="{{ link.url }}" target="{{ link.target }}" rel="me noopener noreferrer" class="link-button" title="{{ link.title }}" aria-label="{{ link.alt }}">
+          <i class="{{ link.icon }}" aria-hidden="true"></i> {{ link.text }}
         </a>
       {% endfor %}
-    </div>
+    </nav>
 
-    <div class="button-container">
-      <div class="button-group">
-        {% for item in socials %}
-          {% assign social = item.social %}
-          <a href="{{ social.url }}" title="{{ social.title }}" target="{{ social.target }}" class="icon-button" alt="{{ social.alt }}">
-            <i class="{{ social.icon }}"></i>
-          </a>
-        {% endfor %}
-      </div>
-    </div>
+    <section class="content-section" aria-labelledby="about-heading">
+      <h2 id="about-heading">關於橙色的品源</h2>
+      <p>「橙色的品源」是陳品源經營的影像創作品牌。品源走進台灣的庄頭與廟埕，透過影片與攝影記錄廟會、土地信仰、宗教民俗，以及神明、陣頭與在地居民的故事。</p>
+      <p>除了宗教民俗，也會分享路邊小祠、鄉村生活、旅遊景點、環島健行與在地美食，帶大家從生活現場認識台灣。</p>
+    </section>
+
+    <section id="faq" class="content-section" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">常見問題</h2>
+      <details>
+        <summary>橙色的品源是誰？</summary>
+        <p>「橙色的品源」是陳品源經營的影像創作品牌，透過影片與攝影記錄台灣的土地信仰、廟會、宗教民俗、庄頭故事與鄉村生活。</p>
+      </details>
+      <details>
+        <summary>橙色的品源主要記錄什麼內容？</summary>
+        <p>主要記錄台灣廟會、神明與庄頭的故事、土地信仰和宗教民俗，也分享路邊小祠、旅遊景點、環島健行、在地美食與生活日常。</p>
+      </details>
+      <details>
+        <summary>可以在哪裡追蹤橙色的品源？</summary>
+        <p>可以在 YouTube、Instagram、Facebook 與 Threads 搜尋「橙色的品源」或帳號 yake2434；本頁提供的連結皆為官方平台。</p>
+      </details>
+      <details>
+        <summary>如何邀請橙色的品源拍攝或合作？</summary>
+        <p>可透過 Instagram、Facebook 私訊，或寄信至<a href="mailto:yake2434@gmail.com">yake2434@gmail.com</a></p>
+      </details>
+    </section>
 
     <footer class="footer">
       {{ footer }}
       <div class="copyright">{{ copyright }}</div>
     </footer>
-  </div>
+  </main>
   <script src="fontawesome/js/all.js" data-auto-replace-svg="nest"></script>
   {% if google_analytics_id %}
-    <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id={{ google_analytics_id }}"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-
       gtag('config', '{{ google_analytics_id }}');
     </script>
   {% endif %}

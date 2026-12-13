@@ -11,7 +11,7 @@ body {
   background-color: #ffffff;
   color: #000000;
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: center;
   min-height: 100vh;
   cursor: default;
@@ -66,7 +66,7 @@ a {
 
 .link-button {
   display: inline-flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 10px;
   background-color: #ff7b00;
   color: #ffffff;
@@ -90,7 +90,7 @@ a {
 
 .button-container {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: center;
 }
 
@@ -105,7 +105,7 @@ a {
   width: 40px;
   height: 40px;
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: center;
   cursor: pointer;
   transition: transform 0.2s;
@@ -174,5 +174,87 @@ a {
 
   .link-button-text {
     color: #8b949e;
+  }
+}
+
+
+/* SEO / AEO visible content */
+.content-section {
+  margin-top: 28px;
+  padding: 22px;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  background: #fafafa;
+  text-align: left;
+}
+
+.content-section h2 {
+  margin-bottom: 14px;
+  font-size: 21px;
+  line-height: 1.35;
+}
+
+.content-section p {
+  margin-top: 10px;
+  color: #444;
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.content-section details {
+  padding: 13px 0;
+  border-top: 1px solid #e5e7eb;
+}
+
+.content-section summary {
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.content-section summary:focus-visible,
+.link-button:focus-visible,
+.footer a:focus-visible,
+.content-section a:focus-visible {
+  outline: 3px solid #ff7b00;
+  outline-offset: 3px;
+}
+
+.content-section a,
+.footer a {
+  color: #c65300;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (prefers-color-scheme: dark) {
+  .content-section {
+    border-color: #30363d;
+    background: #161b22;
+  }
+
+  .content-section p {
+    color: #c9d1d9;
+  }
+
+  .content-section details {
+    border-top-color: #30363d;
+  }
+
+  .content-section a,
+  .footer a {
+    color: #ffa657;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+
+  .link-button:hover,
+  .icon-button:hover {
+    transform: none;
   }
 }
