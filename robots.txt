@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yake2434.github.io/BusinessCard/sitemap.xml
